@@ -1,0 +1,9 @@
+Video URL:
+https://ruckduckco.github.io/player/?list=https://raw.githubusercontent.com/ruckduckco/033ba46991aa1b05/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://ruckduckco.github.io/player/?list=https://raw.githubusercontent.com/ruckduckco/033ba46991aa1b05/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/1322951c042a056d34b19d3e5405abd9.ass
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/0146947ddc79b6fdd1eb4c3eac6e6789.srt
